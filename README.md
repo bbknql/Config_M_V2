@@ -24,3 +24,4 @@ MIT
 - Enhances performance with caching layer
 - Minor bug fixes and improvements
 - Updated dependencies
+# Patch 1759780221 - Resolves encoding issues with special characters
