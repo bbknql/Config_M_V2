@@ -24,3 +24,4 @@ MIT
 - Enhances performance with caching layer
 - Minor bug fixes and improvements
 - Updated dependencies
+# Version: v1.2.0 - 2025-10-07
