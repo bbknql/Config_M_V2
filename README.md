@@ -1,29 +1,20 @@
 # Config_M_V2
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)]()
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)]()
+A modern implementation focusing on simplicity and performance.
 
-Enhances performance with caching layer
-
-## Installation
+## Quick Start
 
 ```bash
-git clone https://github.com/user/Config_M_V2.git
-cd Config_M_V2
 pip install -r requirements.txt
+python main.py
 ```
 
-## Usage
+## Features
 
-```python
-from Config_M_V2 import main
-main.run()
-```
-
-## Contributing
-
-Pull requests are welcome. For major changes, please open an issue first.
+- Clean architecture
+- Comprehensive testing
+- Well documented
 
 ## License
 
-[MIT](LICENSE)
+MIT
